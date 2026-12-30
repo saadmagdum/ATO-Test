@@ -1,0 +1,1 @@
+onload=function(){$.post('/exec/userdata.pl',{sa_name_kuerzel:'123',ma_sprache:2,ma_gui_sprache:2,newgui_background_selected:'ir_bg_01.jpg',vertreter_liste_ids:43,vertreter_liste_ids_add:43,sid:document.TABLE_MAN.sid.value,rm:'save',ma_id:43,sa_id:43,user_articles:1})}
