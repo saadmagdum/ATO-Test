@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var ATTACKER_UID = '45';              // Saad. Change to any UID to prove "any user".
+  var ATTACKER_UID = '45';              // Prajwal. Change to any UID to prove "any user".
   var ENDPOINT = '/exec/userdata.pl';
   var done = false;
 
